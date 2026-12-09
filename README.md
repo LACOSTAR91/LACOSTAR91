@@ -3,7 +3,7 @@
 <!-- https://devicon.dev/ -->
 
 <h1 align="center" color="#fff">👋 Hello everyone, I'm LACOSTAR91!</h1>
-<h3 align="center" color="#fff">18 years old, french developper since 2017</h3>
+<h3 align="center" color="#fff">20 years old, french developper since 2017</h3>
 <br>
 
 <p align="center">
@@ -19,9 +19,9 @@
  <p align="center"></p>
 <div align="center">
     <a href="https://lacostar.fr">
-      <img height="175em" width="45%" src="https://github-readme-stats.vercel.app/api?username=LACOSTAR91&count_private=true&show_icons=true&include_all_commits=true&theme=radical&bg_color=000000"/>
+      <img height="175em" width="45%" src="https://github-stats-extended.vercel.app/api?username=LACOSTAR91&count_private=true&show_icons=true&include_all_commits=true&theme=radical&bg_color=000000"/>
       <!-- Original author: https://github.com/LACOSTAR91 -->
-      <img height="175em" width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LACOSTAR91&lang=FR&theme=radical&bg_color=000000&langs_count=7"/>
+      <img height="175em" width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LACOSTAR91&lang=FR&theme=radical&bg_color=000000&langs_count=7"/>
     </a>
 </div>
   <hr>
